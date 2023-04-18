@@ -2,27 +2,19 @@
 
 ## Resources
 
-- **[Repo](https://github.com/moodmoosh/may)**, managed by [moodmoosh](https://github.com/moodmoosh)
-- **[Wiki](https://github.com/moodmoosh/may/wiki/)**, managed by [moodmoosh](https://github.com/moodmoosh)
-- **[Discord](https://github.com/moodmoosh/may/wiki/)**, managed by [moodmoosh](https://github.com/moodmoosh)
-- **[Subreddit]()**, managed by [Mrbumboleh](https://www.reddit.com/user/Mrbumboleh)
+- **[Repo](https://github.com/MoodMoosh/PublishEnergy)**, managed by DS
+- **[Wiki](https://github.com/MoodMoosh/PublishEnergy/wiki/)**, managed by DS
+- **[Discord](https://github.com/MoodMoosh/PublishEnergy/wiki/)**, managed by DS
 
 ## Stations
 
-- **Name**
-- **Owner**
-- **Contributors**
-- _**Medium**_
-- _**Cadence**_
-
-## `<Medium>`, `<Outlet>`, `<Editor>`
-- [X] daily, u/DoomShmoom, Reddit (r/MayDayStrike), memes
-- [X] ad hoc
-- [ ] _cadence_, _outlet_, _medium_, _owner_ 
+- **[r/MDS]()**, daily posts by DS
 
 ## Personnel
 
-## 
+- **DS**
+
+---
 
 ## Reddit
 
